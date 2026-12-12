@@ -124,3 +124,10 @@ cd thorium-browser-*-avx2-linux-x64
 ## License
 
 Thorium modifications and build scripts are released under the BSD-3-Clause License. Chromium is subject to the original Chromium open-source licensing terms.
+
+---
+
+## Contributors & Acknowledgments
+
+- **[obhasashare2024-namo](https://github.com/obhasashare2024-namo)** — Project Lead & Maintainer
+- **Google Gemini & Anthropic Claude** — AI Engineering Collaborators (`Co-authored-by: Gemini`, `Co-authored-by: Claude`)
